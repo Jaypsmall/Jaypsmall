@@ -210,43 +210,37 @@
 
 <tr>
 
-<td align="center" style="background:#030B12; border:2px solid #6840B8; padding:2px;">
-
-<p align="center">
+<td align="center" style="background:#030B12; border:1px solid #FF8B3D; padding:0.5px;">
+<p align="center" style="border:0.5px solid #00B90C;">
 <img src="https://raw.githubusercontent.com/Jaypsmall/Jaypsmall/output/pacman-contribution-graph-dark.svg" 
 width="100%" 
 alt="Pacman Contribution Graph">
 </p>
-
 <p align="center">
 <img src="https://github-readme-stats-fast.vercel.app/api?username=Jaypsmall&theme=dark&bg_color=030B12&title_color=FFD600&text_color=93BFD6&icon_color=6840B8&border_color=70B9EC&ring=D93831&hide_border=false"
 width="100%"
 alt="GitHub Statistics">
 </p>
-
 <p align="center">
 <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Jaypsmall&theme=dark&bg_color=030B12&title_color=FFD600&text_color=93BFD6&icon_color=8860C8&border_color=70B9EC&layout=compact&hide_border=false"
 width="100%"
 alt="Top Languages">
 </p>
-
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=Jaypsmall&theme=dark&background=030B12&border=70B9EC&stroke=6840B8&ring=D93831&fire=FF8B3D&currStreakLabel=8860C8&sideLabels=8860C8&currStreakNum=93BFD6&sideNums=93BFD6&dates=FFD600&hide_border=false" width="100%" alt="GitHub Contribution Streak">
 </p>
-
-<p align="center">
+<p align="center" style="border:1px solid #00B90C;">
 <img src="https://raw.githubusercontent.com/Jaypsmall/Jaypsmall/main/output/contribs-dark.svg" 
 width="100%" 
 alt="GitHub Contribution 3DStreak">
 </p>
-
-<p align="center" bgcolor="#030B12" style="border: 1px solid #FFD600; background-color: #030B12; padding: 2px;" cellspacing="5" cellpadding="0">
+<p align="center" bgcolor="#030B12" style="border:1px solid #70B9EC; background-color: #030B12; padding:6px;" cellspacing="6" cellpadding="6">
   <a href="https://kotlinlang.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="60" alt="Kotlin" /></a> &nbsp;&nbsp;
   <a href="https://flutter.dev" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" height="60" alt="Flutter" /></a> &nbsp;&nbsp;
   <a href="https://dart.dev" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" height="60" alt="Dart" /></a> &nbsp;&nbsp;
-<a href="https://isocpp.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" height="60" alt="C++" /></a> &nbsp;&nbsp;
+  <a href="https://isocpp.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" height="60" alt="C++" /></a> &nbsp;&nbsp;
   <a href="https://www.android.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="60" alt="Android" /></a> &nbsp;&nbsp;
-  <img src="https://github.com/Jaypsmall/Jaypsmall/blob/e41fbcc471bda80eca5903650c7c3911fd84d981/assets/icon_labR512.png" height="60" alt="Lab" /> &nbsp;&nbsp;
+  <a><img src="https://github.com/Jaypsmall/Jaypsmall/blob/e41fbcc471bda80eca5903650c7c3911fd84d981/assets/icon_labR512.png" height="60" alt="Lab" /></a &nbsp;&nbsp;
   <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" height="60" alt="Python" /></a> &nbsp;&nbsp;
   <a href="https://www.rust-lang.org" target="_blank"><img src="https://rustacean.net/assets/rustacean-flat-happy.svg" height="60" alt="Rust" /></a> &nbsp;&nbsp;
   <a href="https://git-scm.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" height="60" alt="Git" /></a>
