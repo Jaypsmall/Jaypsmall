@@ -22,7 +22,7 @@
 
 # 😈 Dark Tools 😈 
 
-<td width="50%" valign="top" align="center">
+<td width="100%" valign="top" align="center">
  
 ### <b>Root &nbsp;·&nbsp; Pentesting &nbsp;·&nbsp; Android</b>
 
@@ -116,7 +116,7 @@
 
 # 📱 General Apps 📱
 
-<td width="50%" valign="top" align="center">
+<td width="100%" valign="top" align="center">
 
 ### <b>Utilities &nbsp;·&nbsp; Accessibility &nbsp;·&nbsp; Science</b>
 
