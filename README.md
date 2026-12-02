@@ -28,7 +28,7 @@
 
 <br>
 
-<table align="center" cellspacing="1" cellpadding="0">
+<table align="center" width="100%" cellspacing="1" cellpadding="0">
 
 <tr>
 
