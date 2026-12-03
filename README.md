@@ -208,7 +208,6 @@
 
 <table width="100%">
 
-<td align="center" width="100%" style="background:#030B12; border:1px solid #FF8B3D; padding:0.5px;">
 <p align="center" width="100%" style="border:0.5px solid #00B90C;">
 <img src="https://raw.githubusercontent.com/Jaypsmall/Jaypsmall/output/pacman-contribution-graph-dark.svg" 
 width="100%" 
