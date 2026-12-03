@@ -213,6 +213,9 @@
 <img src="https://raw.githubusercontent.com/Jaypsmall/Jaypsmall/output/pacman-contribution-graph-dark.svg" 
 width="100%" 
 alt="Pacman Contribution Graph">
+<img src="https://raw.githubusercontent.com/Jaypsmall/Jaypsmall/main/output/contribs-dark.svg" 
+width="100%" 
+alt="GitHub Contribution 3DStreak">
 </p>
 <p align="center">
 <img src="https://github-readme-stats-fast.vercel.app/api?username=Jaypsmall&theme=dark&bg_color=030B12&title_color=FFD600&text_color=93BFD6&icon_color=6840B8&border_color=70B9EC&ring=D93831&hide_border=false"
@@ -226,11 +229,6 @@ alt="Top Languages">
 </p>
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=Jaypsmall&theme=dark&background=030B12&border=70B9EC&stroke=6840B8&ring=D93831&fire=FF8B3D&currStreakLabel=8860C8&sideLabels=8860C8&currStreakNum=93BFD6&sideNums=93BFD6&dates=FFD600&hide_border=false" width="100%" alt="GitHub Contribution Streak">
-</p>
-<p align="center" style="border:1px solid #00B90C;">
-<img src="https://raw.githubusercontent.com/Jaypsmall/Jaypsmall/main/output/contribs-dark.svg" 
-width="100%" 
-alt="GitHub Contribution 3DStreak">
 </p>
 <p align="center" bgcolor="#030B12" style="border:1px solid #70B9EC; background-color: #030B12; padding:6px;" cellspacing="6" cellpadding="6">
   <a href="https://kotlinlang.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="60" alt="Kotlin" /></a> &nbsp;&nbsp;
