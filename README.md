@@ -1,6 +1,5 @@
 
 <div align="center">
-
 <tr>
 
 <td align="center" width="100%" style="background:#030B12; border:2px solid #6840B8; padding:0px;">
