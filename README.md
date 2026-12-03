@@ -208,16 +208,14 @@
 
 <table width="100%">
 
-<td align="center" style="background:#030B12; border:1px solid #FF8B3D; padding:0.5px;">
-<p align="center" style="border:0.5px solid #00B90C;">
+<td align="center" width="100%" style="background:#030B12; border:1px solid #FF8B3D; padding:0.5px;">
+<p align="center" width="100%" style="border:0.5px solid #00B90C;">
 <img src="https://raw.githubusercontent.com/Jaypsmall/Jaypsmall/output/pacman-contribution-graph-dark.svg" 
 width="100%" 
 alt="Pacman Contribution Graph">
 <img src="https://raw.githubusercontent.com/Jaypsmall/Jaypsmall/main/output/contribs-dark.svg" 
 width="100%" 
 alt="GitHub Contribution 3DStreak">
-</p>
-<p align="center">
 <img src="https://github-readme-stats-fast.vercel.app/api?username=Jaypsmall&theme=dark&bg_color=030B12&title_color=FFD600&text_color=93BFD6&icon_color=6840B8&border_color=70B9EC&ring=D93831&hide_border=false"
 width="100%"
 alt="GitHub Statistics">
