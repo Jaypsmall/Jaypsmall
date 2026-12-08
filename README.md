@@ -227,6 +227,7 @@ alt="Top Languages">
 <img src="https://streak-stats.demolab.com?user=Jaypsmall&theme=dark&background=030B12&border=70B9EC&stroke=6840B8&ring=D93831&fire=FF8B3D&currStreakLabel=8860C8&sideLabels=8860C8&currStreakNum=93BFD6&sideNums=93BFD6&dates=FFD600&hide_border=false" width="100%" alt="GitHub Contribution Streak">
 </p>
 <p align="center" bgcolor="#030B12" style="border:1px solid #70B9EC; background-color: #030B12; padding:6px;" cellspacing="6" cellpadding="6">
+ <a><img src="https://github.com/Jaypsmall/Jaypsmall/blob/e41fbcc471bda80eca5903650c7c3911fd84d981/assets/icon_labA512.png" height="60" alt="Lab" /></a> &nbsp;&nbsp;
   <a href="https://kotlinlang.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="60" alt="Kotlin" /></a> &nbsp;&nbsp;
   <a href="https://flutter.dev" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" height="60" alt="Flutter" /></a> &nbsp;&nbsp;
   <a href="https://dart.dev" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" height="60" alt="Dart" /></a> &nbsp;&nbsp;
