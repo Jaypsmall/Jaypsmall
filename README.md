@@ -455,6 +455,11 @@ Security testing and fuzzing utilities for Android environments.<br><br>
 
 CPU governor control, thermal monitoring and performance profiles.<br><br>
 
+<a href="https://github.com/Jaypsmall/CpuTemp">
+<img src="https://github.com/user-attachments/assets/3d4b00ec-7ff6-4374-bf37-321e7f649831"
+     width="100">
+</a><br><br>
+
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" />&nbsp; <br><br><code>Magisk</code> <code>KernelSU</code><br><br>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="30" alt="Android" /><br>
 <a href="https://github.com/Jaypsmall/CpuTemp">
