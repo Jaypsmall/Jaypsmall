@@ -33,7 +33,7 @@
 <td align="center"
     style="border:2px solid:#6840B8; background:#030B12; padding:0px;">
 <a href="https://github.com/Jaypsmall/CpuTemp">
-<img src="https://github.com/user-attachments/assets/bcc27085-68f8-4ca7-a8be-6dd9f012b0d2"
+<img src="https://github.com/user-attachments/assets/3d4b00ec-7ff6-4374-bf37-321e7f649831"
      width="120">
 </a>
 </td>
