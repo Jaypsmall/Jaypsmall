@@ -185,7 +185,7 @@
 </td>
 
 <td align="center" 
-    style="border:2px solid #FFD600; background-color:#030B12; padding:0px;">
+    style="border:1px solid #FFD600; background-color:#030B12; padding:0px;">
 <a href="https://jaypsmall.github.io/HexColor-Pro">
 <img src="https://github.com/user-attachments/assets/bf2cdfb2-9dcb-4763-97bd-9606d5a428e5" 
     width="120">
