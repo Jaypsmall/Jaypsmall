@@ -717,6 +717,6 @@ Repository:
 
 ***"Creando herramientas para Android que superan los límites de la plataforma."***
 
-*Hecho con 💛 para la comunidad de Android y ciberseguridad.*
+**Hecho con 💛 para la comunidad de Android y ciberseguridad.**
 
 </div>
