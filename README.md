@@ -8,63 +8,6 @@
 </tr>
 </div>
 
----
-
-### // COLLECTION · Demoni
-
-<p>Creative, AI &amp; Utility Tools</p>
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://jaypsmall.github.io/DemoniTalk-Pro/"> 
-        <img src="https://raw.githubusercontent.com/Jaypsmall/DemoniTalk-Pro/master_v2.0.6_IA/docs/assets/demoni-talk-pro.png" alt="DemoniTalk Pro" width="100%" />
-      </a>
-      <br />
-      <sub><b>01 · DemoniTalk Pro</b></sub>
-      <br />
-      <sub>Voice assistant, accessibility,  AI.</sub>
-      <br />
-      <a href="https://jaypsmall.github.io/DemoniTalk-Pro/"><b>OPEN PROJECT ↗</b></a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://jaypsmall.github.io/DemoniTalk/">
-        <img src="https://raw.githubusercontent.com/Jaypsmall/DemoniTalk/master/docs/assets/demoni-talk.png" alt="DemoniTalk" width="100%" />
-      </a>
-      <br />
-      <sub><b>02 · DemoniTalk</b></sub>
-      <br />
-      <sub>Voice control and automations tools.</sub>
-      <br />
-      <a href="https://jaypsmall.github.io/DemoniTalk/"><b>OPEN PROJECT ↗</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://jaypsmall.github.io/DemoniDraw/">
-        <img src="https://raw.githubusercontent.com/Jaypsmall/DemoniDraw/master/docs/assets/demoni-draw.png" alt="DemoniDraw" width="100%" />
-      </a>
-      <br />
-      <sub><b>03 · DemoniDraw</b></sub>
-      <br />
-      <sub>Creative drawing and visual tools.</sub>
-      <br />
-      <a href="https://jaypsmall.github.io/DemoniDraw/"><b>OPEN PROJECT ↗</b></a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://jaypsmall.github.io/DemoniWifi/">
-        <img src="https://raw.githubusercontent.com/Jaypsmall/DemoniWifi/master/assets/demoni-wifi.png" alt="DemoniWifi" width="100%" />
-      </a>
-      <br />
-      <sub><b>04 · DemoniWifi</b></sub>
-      <br />
-      <sub>Network tools and WiFi utilities.</sub>
-      <br />
-      <a href="https://jaypsmall.github.io/DemoniWifi/"><b>OPEN PROJECT ↗</b></a>
-    </td>
-  </tr>
-</table>
-
 
 <!-- ===================================================== -->
 <!--                    APP SHOWCASE                        -->
@@ -252,6 +195,62 @@
 
 </table>
 
+---
+
+## // COLLECTION · Demoni
+
+<p>Creative, AI &amp; Utility Tools</p>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://jaypsmall.github.io/DemoniTalk-Pro/"> 
+        <img src="https://raw.githubusercontent.com/Jaypsmall/DemoniTalk-Pro/master_v2.0.6_IA/docs/assets/demoni-talk-pro.png" alt="DemoniTalk Pro" width="100%" />
+      </a>
+      <br />
+      <sub><b>01 · DemoniTalk Pro</b></sub>
+      <br />
+      <sub>Voice assistant, accessibility,  AI.</sub>
+      <br />
+      <a href="https://jaypsmall.github.io/DemoniTalk-Pro/"><b>OPEN PROJECT ↗</b></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://jaypsmall.github.io/DemoniTalk/">
+        <img src="https://raw.githubusercontent.com/Jaypsmall/DemoniTalk/master/docs/assets/demoni-talk.png" alt="DemoniTalk" width="100%" />
+      </a>
+      <br />
+      <sub><b>02 · DemoniTalk</b></sub>
+      <br />
+      <sub>Voice control and automations tools.</sub>
+      <br />
+      <a href="https://jaypsmall.github.io/DemoniTalk/"><b>OPEN PROJECT ↗</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://jaypsmall.github.io/DemoniDraw/">
+        <img src="https://raw.githubusercontent.com/Jaypsmall/DemoniDraw/master/docs/assets/demoni-draw.png" alt="DemoniDraw" width="100%" />
+      </a>
+      <br />
+      <sub><b>03 · DemoniDraw</b></sub>
+      <br />
+      <sub>Creative drawing and visual tools.</sub>
+      <br />
+      <a href="https://jaypsmall.github.io/DemoniDraw/"><b>OPEN PROJECT ↗</b></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://jaypsmall.github.io/DemoniWifi/">
+        <img src="https://raw.githubusercontent.com/Jaypsmall/DemoniWifi/master/assets/demoni-wifi.png" alt="DemoniWifi" width="100%" />
+      </a>
+      <br />
+      <sub><b>04 · DemoniWifi</b></sub>
+      <br />
+      <sub>Network tools and WiFi utilities.</sub>
+      <br />
+      <a href="https://jaypsmall.github.io/DemoniWifi/"><b>OPEN PROJECT ↗</b></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
