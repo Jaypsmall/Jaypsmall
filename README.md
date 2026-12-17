@@ -197,7 +197,7 @@
 
 ---
 
-## // COLLECTION · Demoni
+## 01 // COLLECTION · Demoni
 
 <p>Creative, AI &amp; Utility Tools</p>
 
@@ -251,6 +251,37 @@
     </td>
   </tr>
 </table>
+
+## 02 // SUITE · HEXROOT
+
+<p>Android Security &amp; Research Tools</p>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://jaypsmall.github.io/HexRootScan/">
+        <img src="https://raw.githubusercontent.com/Jaypsmall/HexRootScan/master-suite/docs/asset/HexRootScan.jpg" alt="HexRootScan" width="100%" />
+      </a>
+      <br />
+      <sub><b>01 · HEXROOTSCAN</b></sub>
+      <br />
+      <sub>Android security scanning and research tools.</sub>
+      <br />
+      <a href="https://jaypsmall.github.io/HexRootScan/"><b>OPEN PROJECT ↗</b></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://jaypsmall.github.io/HexRootFuzz/">
+        <img src="https://raw.githubusercontent.com/Jaypsmall/HexRootFuzz/master/docs/assets/HexRootFuzz.jpg" alt="HexRootFuzz" width="100%" />
+      </a>
+      <br />
+      <sub><b>02 · HEXROOTFUZZ</b></sub>
+      <br />
+      <sub>Android fuzzing and testing tools.</sub>
+      <br />
+      <a href="https://jaypsmall.github.io/HexRootFuzz/"><b>OPEN PROJECT ↗</b></a>
+    </td>
+  </tr>
+</table> 
 
 ---
 
