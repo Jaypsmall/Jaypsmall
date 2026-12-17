@@ -276,7 +276,7 @@
       <br />
       <sub><b>02 · HEXROOTFUZZ</b></sub>
       <br />
-      <sub>Android fuzzing and testing tools.</sub>
+      <sub>Android fuzzing, worklist and testing tools.</sub>
       <br />
       <a href="https://jaypsmall.github.io/HexRootFuzz/"><b>OPEN PROJECT ↗</b></a>
     </td>
