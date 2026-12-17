@@ -18,7 +18,7 @@
   <tr>
     <td align="center" width="50%">
       <a href="https://jaypsmall.github.io/DemoniTalk-Pro/">
-        <img src="https://raw.githubusercontent.com/Jaypsmall/DemoniTalk-Pro/main/docs/assets/demoni-talk-pro.png" alt="DemoniTalk Pro" width="100%" />
+        <img src="https://raw.githubusercontent.com/Jaypsmall/DemoniTalk-Pro/master/docs/assets/demoni-talk-pro.png" alt="DemoniTalk Pro" width="100%" />
       </a>
       <br />
       <sub><b>01 · DemoniTalk Pro</b></sub>
@@ -29,7 +29,7 @@
     </td>
     <td align="center" width="50%">
       <a href="https://jaypsmall.github.io/DemoniTalk/">
-        <img src="https://raw.githubusercontent.com/Jaypsmall/DemoniTalk/main/docs/assets/demoni-talk.png" alt="DemoniTalk" width="100%" />
+        <img src="https://raw.githubusercontent.com/Jaypsmall/DemoniTalk/master/docs/assets/demoni-talk.png" alt="DemoniTalk" width="100%" />
       </a>
       <br />
       <sub><b>02 · DemoniTalk</b></sub>
@@ -42,7 +42,7 @@
   <tr>
     <td align="center" width="50%">
       <a href="https://jaypsmall.github.io/DemoniDraw/">
-        <img src="https://raw.githubusercontent.com/Jaypsmall/DemoniDraw/main/docs/assets/demoni-draw.png" alt="DemoniDraw" width="100%" />
+        <img src="https://raw.githubusercontent.com/Jaypsmall/DemoniDraw/master/docs/assets/demoni-draw.png" alt="DemoniDraw" width="100%" />
       </a>
       <br />
       <sub><b>03 · DemoniDraw</b></sub>
@@ -53,7 +53,7 @@
     </td>
     <td align="center" width="50%">
       <a href="https://jaypsmall.github.io/DemoniWifi/">
-        <img src="https://raw.githubusercontent.com/Jaypsmall/DemoniWifi/main/docs/assets/demoni-wifi.png" alt="DemoniWifi" width="100%" />
+        <img src="https://raw.githubusercontent.com/Jaypsmall/DemoniWifi/master/docs/assets/demoni-wifi.png" alt="DemoniWifi" width="100%" />
       </a>
       <br />
       <sub><b>04 · DemoniWifi</b></sub>
