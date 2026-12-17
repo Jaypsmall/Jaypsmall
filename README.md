@@ -23,7 +23,7 @@
       <br />
       <sub><b>01 · DemoniTalk Pro</b></sub>
       <br />
-      <sub>Voice assistant, accessibility, dual speech engines &amp; AI.</sub>
+      <sub>Voice assistant, accessibility, dual speech engines, AI.</sub>
       <br />
       <a href="https://jaypsmall.github.io/DemoniTalk-Pro/"><b>OPEN PROJECT ↗</b></a>
     </td>
