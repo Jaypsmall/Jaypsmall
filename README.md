@@ -53,7 +53,7 @@
     </td>
     <td align="center" width="50%">
       <a href="https://jaypsmall.github.io/DemoniWifi/">
-        <img src="https://raw.githubusercontent.com/Jaypsmall/DemoniWifi/master/docs/assets/demoni-wifi.png" alt="DemoniWifi" width="100%" />
+        <img src="https://raw.githubusercontent.com/Jaypsmall/DemoniWifi/master/assets/demoni-wifi.png" alt="DemoniWifi" width="100%" />
       </a>
       <br />
       <sub><b>04 · DemoniWifi</b></sub>
