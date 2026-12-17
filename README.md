@@ -17,8 +17,8 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="https://jaypsmall.github.io/DemoniTalk-Pro/">
-        <img src="https://raw.githubusercontent.com/Jaypsmall/DemoniTalk-Pro/master/docs/assets/demoni-talk-pro.png" alt="DemoniTalk Pro" width="100%" />
+      <a href="https://jaypsmall.github.io/DemoniTalk-Pro/"> 
+        <img src="https://raw.githubusercontent.com/Jaypsmall/DemoniTalk-Pro/master_v2.0.6_IA/docs/assets/demoni-talk-pro.png" alt="DemoniTalk Pro" width="100%" />
       </a>
       <br />
       <sub><b>01 · DemoniTalk Pro</b></sub>
