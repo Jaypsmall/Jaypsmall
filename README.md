@@ -236,7 +236,7 @@
       <br />
       <sub>Creative drawing and visual tools.</sub>
       <br />
-      <a href="https://jaypsmall.github.io/DemoniDraw/"><img src="https://img.shields.io/badge/OPEN PROJECT ↗-181717?style=flat&logo=github&logoColor=F4C304"/></a>
+      <a href="https://jaypsmall.github.io/DemoniDraw/"><img src="https://img.shields.io/badge/OPEN PROJECT ↗-181717?style=flat&logo=github&logoColor=16C404"/></a>
     </td>
     <td align="center" width="50%">
       <a href="https://jaypsmall.github.io/DemoniWifi/">
