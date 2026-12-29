@@ -212,7 +212,7 @@
       <br />
       <sub>Voice assistant, accessibility,  AI.</sub>
       <br />
-      <a href="https://jaypsmall.github.io/DemoniTalk-Pro/"><img src="https://img.shields.io/badge/OPEN PROJECT ↗-181717?style=flat&logo=github&logoColor=red"/></a>
+      <a href="https://jaypsmall.github.io/DemoniTalk-Pro/"><img src="https://img.shields.io/badge/OPEN PROJECT ↗-181717?style=flat&logo=github&logoColor=FA5341"/></a>
     </td>
     <td align="center" width="50%">
       <a href="https://jaypsmall.github.io/DemoniTalk/">
@@ -223,7 +223,7 @@
       <br />
       <sub>Voice control and automations tools.</sub>
       <br />
-      <a href="https://jaypsmall.github.io/DemoniTalk/"><img src="https://img.shields.io/badge/OPEN PROJECT ↗-181717?style=flat&logo=github&logoColor=red"></a>
+      <a href="https://jaypsmall.github.io/DemoniTalk/"><img src="https://img.shields.io/badge/OPEN PROJECT ↗-181717?style=flat&logo=github&logoColor=FA5341"></a>
     </td>
   </tr>
   <tr>
