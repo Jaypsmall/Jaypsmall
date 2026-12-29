@@ -223,7 +223,7 @@
       <br />
       <sub>Voice control and automations tools.</sub>
       <br />
-      <a href="https://jaypsmall.github.io/DemoniTalk/"><img src="https://img.shields.io/badge/OPEN PROJECT ↗-181717?style=flat&logo=github&logoColor=FA5341"></a>
+      <a href="https://jaypsmall.github.io/DemoniTalk/"><img src="https://img.shields.io/badge/OPEN PROJECT ↗-181717?style=flat&logo=github&logoColor=F4C304"></a>
     </td>
   </tr>
   <tr>
@@ -236,7 +236,7 @@
       <br />
       <sub>Creative drawing and visual tools.</sub>
       <br />
-      <a href="https://jaypsmall.github.io/DemoniDraw/"><img src="https://img.shields.io/badge/OPEN PROJECT ↗-181717?style=flat&logo=github&logoColor=red"/></a>
+      <a href="https://jaypsmall.github.io/DemoniDraw/"><img src="https://img.shields.io/badge/OPEN PROJECT ↗-181717?style=flat&logo=github&logoColor=F4C304"/></a>
     </td>
     <td align="center" width="50%">
       <a href="https://jaypsmall.github.io/DemoniWifi/">
@@ -247,7 +247,7 @@
       <br />
       <sub>Network tools and WiFi utilities.</sub>
       <br />
-      <a href="https://jaypsmall.github.io/DemoniWifi/"><img src="https://img.shields.io/badge/OPEN PROJECT ↗-181717?style=flat&logo=github&logoColor=red"/></a>
+      <a href="https://jaypsmall.github.io/DemoniWifi/"><img src="https://img.shields.io/badge/OPEN PROJECT ↗-181717?style=flat&logo=github&logoColor=0436B7"/></a>
     </td>
   </tr>
 </table>
