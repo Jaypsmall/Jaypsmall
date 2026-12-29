@@ -212,7 +212,7 @@
       <br />
       <sub>Voice assistant, accessibility,  AI.</sub>
       <br />
-      <a href="https://jaypsmall.github.io/DemoniTalk-Pro/"><b>OPEN PROJECT ↗</b></a>
+      <a href="https://jaypsmall.github.io/DemoniTalk-Pro/"><img src="https://img.shields.io/badge/OPEN PROJECT ↗-181717?style=flat&logo=github&logoColor=red"/></a>
     </td>
     <td align="center" width="50%">
       <a href="https://jaypsmall.github.io/DemoniTalk/">
@@ -223,7 +223,7 @@
       <br />
       <sub>Voice control and automations tools.</sub>
       <br />
-      <a href="https://jaypsmall.github.io/DemoniTalk/"><b>OPEN PROJECT ↗</b></a>
+      <a href="https://jaypsmall.github.io/DemoniTalk/"><img src="https://img.shields.io/badge/OPEN PROJECT ↗-181717?style=flat&logo=github&logoColor=red"></a>
     </td>
   </tr>
   <tr>
@@ -236,7 +236,7 @@
       <br />
       <sub>Creative drawing and visual tools.</sub>
       <br />
-      <a href="https://jaypsmall.github.io/DemoniDraw/"><b>OPEN PROJECT ↗</b></a>
+      <a href="https://jaypsmall.github.io/DemoniDraw/"><img src="https://img.shields.io/badge/OPEN PROJECT ↗-181717?style=flat&logo=github&logoColor=red"/></a>
     </td>
     <td align="center" width="50%">
       <a href="https://jaypsmall.github.io/DemoniWifi/">
@@ -247,7 +247,7 @@
       <br />
       <sub>Network tools and WiFi utilities.</sub>
       <br />
-      <a href="https://jaypsmall.github.io/DemoniWifi/"><b>OPEN PROJECT ↗</b></a>
+      <a href="https://jaypsmall.github.io/DemoniWifi/"><img src="https://img.shields.io/badge/OPEN PROJECT ↗-181717?style=flat&logo=github&logoColor=red"/></a>
     </td>
   </tr>
 </table>
