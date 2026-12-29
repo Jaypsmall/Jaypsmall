@@ -278,7 +278,8 @@
       <br />
       <sub>Android fuzzing, worklist and testing tools.</sub>
       <br />
-      <a href="https://jaypsmall.github.io/HexRootFuzz/"><b>OPEN PROJECT ↗</b></a>
+      <a href="https://jaypsmall.github.io/HexRootFuzz"><img src="https://img.shields.io/badge/OPEN PROJECT ↗-181717?style=flat&logo=github&logoColor=3868D8">
+</a>
     </td>
   </tr>
 </table> 
