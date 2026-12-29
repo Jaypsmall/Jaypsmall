@@ -267,7 +267,8 @@
       <br />
       <sub>Android security scanning and research tools.</sub>
       <br />
-      <a href="https://jaypsmall.github.io/HexRootScan/"><b>OPEN PROJECT ↗</b></a>
+      <a href="https://jaypsmall.github.io/HexRootScan/"><img src="https://img.shields.io/badge/OPEN PROJECT ↗-181717?style=flat&logo=github&logoColor=3868D8"/>
+</a>
     </td>
     <td align="center" width="50%">
       <a href="https://jaypsmall.github.io/HexRootFuzz/">
